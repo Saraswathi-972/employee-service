@@ -10,4 +10,5 @@ public interface EmployeeRepository extends JpaRepository<Employee, Long>, JpaSp
 
     boolean existsByEmployeeNumber(String employeeNumber);
     boolean existsByEmployeeNumberAndIdNot(String employeeNumber, Long id);
+    Optional<Employee> findByEmployeeNumber(String employeeNumber);
 }
